@@ -379,6 +379,7 @@ func handleStatus(client *maxigo.Client, ctx context.Context, chatID int64) {
 		_, _ = client.SendMessage(ctx, chatID, &maxigo.NewMessageBody{
 			Text: maxigo.Some("Сначала зарегистрируйтесь!"),
 		})
+		sendRegistrationMenu(client, ctx, chatID)
 		return
 	}
 
